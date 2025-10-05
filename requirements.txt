@@ -1,0 +1,26 @@
+# Core dependencies
+fastapi==0.104.1
+uvicorn==0.24.0
+httpx==0.25.2
+
+# OCR and Image Processing
+easyocr==1.7.1
+opencv-python-headless==4.8.1.78  # Changed to headless version
+pillow==10.1.0
+numpy>=1.21.0
+
+# Language Detection
+langid==1.1.6
+
+# Database
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9  # PostgreSQL adapter
+alembic==1.12.1  # For database migrations
+
+# GPU Support
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0
+
+# Development and testing
+pytest==7.4.3
